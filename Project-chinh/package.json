@@ -1,0 +1,25 @@
+{
+  "name": "agriculture-supply-chain",
+  "version": "1.0.0",
+  "description": "DApp theo dõi nguồn gốc nông sản trên Blockchain",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cd frontend && npm start",
+    "install-deps": "npm install && cd frontend && npm install"
+  },
+  "keywords": [
+    "blockchain",
+    "supply-chain",
+    "ethereum",
+    "solidity",
+    "web3"
+  ],
+  "author": "Senior Web3 Developer",
+  "license": "MIT",
+  "dependencies": {
+    "qrcode.react": "^4.2.0",
+    "solc": "^0.8.34",
+    "web3": "^1.10.0"
+  }
+}

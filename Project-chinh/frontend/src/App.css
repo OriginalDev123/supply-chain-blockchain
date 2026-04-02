@@ -1,0 +1,43 @@
+/* App specific styles */
+.App {
+  min-height: 100vh;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-block;
+  color: white;
+}
+
+.created {
+  background: #9e9e9e;
+}
+
+.farming {
+  background: #4caf50;
+}
+
+.harvested {
+  background: #ff9800;
+}
+
+.in-transit {
+  background: #2196f3;
+}
+
+.at-warehouse {
+  background: #673ab7;
+}
+
+.at-retailer {
+  background: #795548;
+}
+
+.sold {
+  background: #e91e63;
+}
+
+/* Additional component-specific styles can be added here */
